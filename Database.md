@@ -1,0 +1,2 @@
+In this project, it's taken a code-first design of the database structure. You can have a look of these tables in the OnlineMarketPlace.Domain project. The database diagram can be seen below:
+> ![](https://i.imgur.com/fdQls78.png)
