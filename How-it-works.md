@@ -8,4 +8,4 @@ The steps are as follows:
 4. The data from the database is being filtered based on the data sent from the DTO
 5. The filtered data is packed into another DTO and sent back to the client
 
-A similar principle is used for other types of requests. More is explained in the documentation of each API command.
+A similar principle is used for other types of requests. More is explained in the documentation of each API command. Each command is grouped by their controllers in the API.
