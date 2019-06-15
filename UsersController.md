@@ -31,3 +31,6 @@ Search parameters are the users First name (FirstName), Last name (LastName) or 
 
 GetUserDto:
 >![](https://i.imgur.com/s4rBK7d.png)
+
+# Deleting users
+
