@@ -27,7 +27,7 @@ You can fetch users by making a GET request to the api/Users route and it can be
 1. By adding "/{userID}" at the end of the URL and it returns a single GetUserDto
 2. By sending search parameters and it returns a collection of GetUserDto-s
 
-Search parameters are the users First name(FirstName), Last name(LastName) or Email address(Email). The names of the search parameters are in brackets. If no users are found based on the search criteria a Http Response Code 404 is returned, otherwise Http Response Code 200 is returned.
+Search parameters are the users First name (FirstName), Last name (LastName) or Email address (Email). The names of the search parameters are in brackets. If no users are found based on the search criteria a Http Response Code 404 is returned, otherwise Http Response Code 200 is returned.
 
 GetUserDto:
 >![](https://i.imgur.com/s4rBK7d.png)
