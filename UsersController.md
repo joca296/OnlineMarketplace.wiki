@@ -34,3 +34,9 @@ GetUserDto:
 
 # Deleting users
 
+User deletion is initiated by sending a DELETE request to the api/Users route and adding /{userID} parameter at the end. When initiated and if the user with the given ID exists, all of the users shipping addresses and orders are also deleted.
+
+## Returns
+* Status code: 200 - User is successfully deleted
+* Status code: 404 - User with given ID doesn't exists in the database
+* Status code: 500 - Other server errors
