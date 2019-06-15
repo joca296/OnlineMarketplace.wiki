@@ -62,3 +62,9 @@ Changing user email addresses is initiated by sending a PUT request to the api/U
 * Status code: 200 - User is successfully changed email address
 * Status code: 404 - User with given ID doesn't exists in the database
 * Status code: 500 - Other server errors
+
+# Authenticating user
+
+User authentication is initiated by making a post request at the api/Users/Authenticate route. In the form-data it takes an email address and a password. When initiated, it looks for a user with matching user credentials. If a user is found a GetUserBasicDto is returned, otherwise a Http Response Code 404 is returned.
+
+>![](https://i.imgur.com/senZHV5.png)
