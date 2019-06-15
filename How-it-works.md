@@ -3,9 +3,9 @@ Here is described how the API communicates between the client and the server. Fo
 The steps are as follows:
 1. The client makes a post request to a given controller
 2. The API packs the form data to a "Data-Transfer Object" (DTO for short)
-> A DTO, as the name implies, is an object that's used for the excange of data between the server and client. In this instance, when the data is filtered on the server, relevant data from multiple tables is packed into a single DTO and sent to the client.
+> A DTO, as the name implies, is an object that's used for the excange of data between the server and client. In this instance, when the data is filtered on the server, relevant data from multiple tables is packed into a single DTO and sent to the client. All DTOs can be found in the OnlineMarketPlace.Application.DataTransfer namespace.
 3. The DTO is passed to the execution method of a "EFCommand" object
-> The "EfCommand" class is an implementation of the "ICommand" interface. The interface holds two method declarations, validation and execution. The validation method is used to check if the data sent to the server is valid for entry and returns a boolean, confirming if the data is valid. Otherwise, an exception will be thrown. The Execution method is where the bussiness logic is defined. This is where the data is being processed on the server. It can return a DTO or nothing based on what type of command it is.
+> The "EfCommand" class is an implementation of the "ICommand" interface. The interface holds two method declarations, validation and execution. The validation method is used to check if the data sent to the server is valid for entry and returns a boolean, confirming if the data is valid. Otherwise, an exception will be thrown. The Execution method is where the bussiness logic is defined. This is where the data is being processed on the server. It can return a DTO or nothing based on what type of command it is. All EfCommands can be found in the OnlineMarketPlace.EfCommands namespace.
 4. The data from the database is being filtered based on the data sent from the DTO
 5. The filtered data is packed into another DTO and sent back to the client
 
