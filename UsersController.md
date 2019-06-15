@@ -40,3 +40,25 @@ User deletion is initiated by sending a DELETE request to the api/Users route an
 * Status code: 200 - User is successfully deleted
 * Status code: 404 - User with given ID doesn't exists in the database
 * Status code: 500 - Other server errors
+
+# Changing user password
+
+Changing user passwords is initiated by sending a PUT request to the api/Users/{id}/ChangePasswords. Where the id parameter corresponds to a user ID in the database. It also takes a ChangePasswordDto as an argument.
+
+>![](https://i.imgur.com/kyIW0KH.png)
+
+## Returns
+* Status code: 200 - User is successfully changed password
+* Status code: 404 - User with given ID doesn't exists in the database
+* Status code: 500 - Other server errors
+
+# Changing user email address
+
+Changing user email addresses is initiated by sending a PUT request to the api/Users/{id}/ChangeEmail. Where the id parameter corresponds to a user ID in the database. It also takes a ChangeEmailDto as an argument. The new email address must be unique in the database.
+
+>![](https://i.imgur.com/SS43AIS.png)
+
+## Returns
+* Status code: 200 - User is successfully changed email address
+* Status code: 404 - User with given ID doesn't exists in the database
+* Status code: 500 - Other server errors
