@@ -12,3 +12,5 @@ The steps are as follows:
 5. The filtered data is packed into another DTO and sent back to the client
 
 A similar principle is used for other types of requests. More is explained in the documentation of each API command. Each command is grouped by their controllers in the API.
+
+Any deletions made in this project are "soft-deletions". The data is not truly deleted in the database, the Active field is set to false. The DbContext class is configured so that inactive rows are filtered out.
