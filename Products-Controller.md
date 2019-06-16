@@ -25,3 +25,15 @@ Can be done in two ways:
 * Status code 200: Product(s) successfully returned
 * Status code 404: Product not found in db based on search criteria
 * Status code 500: Other server issues
+
+# Editing products
+
+It's accomplished by making a PUT request to api/Products/{id}, where the {id} corresponds to a product in the db. It takes the same form-data parameters as the parameters for product creation, but uploading pictures is optional. If no pictures are uploaded, images won't be changed in the db. Otherwise, the old pictures are replaced with new ones.
+
+# Deleting products
+
+Can be done in two ways:
+1. DELETE request at api/Products/{id} where the id corresponds with a productid in the db
+2. Sending search parameters at api/Products via DELETE request, takes the same search parameters as the parameters for product searching.
+
+When deleting, all unshipped products are deleted as well, and the user has been notified via email.
