@@ -28,3 +28,7 @@ Can be done in two ways:
 
 1. DELETE request at api/Orders/{id} where the id corresponds with a orderId in the db
 2. Sending search parameters at api/Orders via DELETE request, takes the same search parameters as the parameters for order searching.
+
+# Marking orders shipped and delivered
+
+This can be done by making a GET request at api/Orders/MarkShipped or api/Orders/MarkDelivered respectively and appending /{id} that corresponds with the orderId in the database.
