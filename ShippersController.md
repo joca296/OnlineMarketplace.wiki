@@ -19,4 +19,4 @@ It's done by sending a PUT request to api/Shippers and attaching /{id} at the en
 
 # Deleting shippers
 
-It's done by sending a DELETE request to api/Shippers and attaching /{id} at the end that corresponds to a shipper in the database. All orders made by this shipper are deleted from the database, and unshipped orders are canceled and the user is notified by email.
+It's done by sending a DELETE request to api/Shippers and attaching /{id} at the end that corresponds to a shipper in the database. All orders made by this shipper are deleted from the database, and unshipped orders are canceled and the user is notified by email if the order is unshipped.
