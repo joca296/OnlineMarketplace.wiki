@@ -13,3 +13,18 @@ Creating an order is accomplished by making a POST request at api/Orders with th
 * Status code 404: The given user, shipping address, product or coupon code doesn't exist in the database
 * Status code 422: The shipping address doesn't belong to the given user
 * Status code 500: Other server issues
+
+# Fetching orders
+
+Can be done in two ways:
+
+1. GET request at api/Orders/{id} where the id corresponds with a orderId in the db
+2. Sending search parameters at api/Orders via GET request
+>![](https://i.imgur.com/4l7tyvr.png)
+
+# Deleting orders
+
+Can be done in two ways:
+
+1. DELETE request at api/Orders/{id} where the id corresponds with a orderId in the db
+2. Sending search parameters at api/Orders via DELETE request, takes the same search parameters as the parameters for order searching.
