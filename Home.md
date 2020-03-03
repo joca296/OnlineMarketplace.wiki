@@ -1,6 +1,6 @@
 # OnlineMarktetPlace
 
-This is a school project and it's mainly an API for a fictional marketplace with online purchace capabilities. It's done using ASP.NET Core 2.2 and uses Microsoft's EntityFramework for working with the database. In this wiki, all of the functionalities will be covered and explained. 
+This is a school project and it's mainly an API for a fictional marketplace with online purchase capabilities. It's done using ASP.NET Core 2.2 and uses Microsoft's EntityFramework for working with the database. In this wiki, all of the functionalities will be covered and explained. 
 
 You can test the API out by:
 1. Running Microsoft's SQL Server from your local machine,
